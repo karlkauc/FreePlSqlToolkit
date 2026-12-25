@@ -5,7 +5,7 @@ plugins {
 
 dependencies {
     implementation("org.eclipse.jgit:org.eclipse.jgit:7.7.1.202607240634-r")
-    implementation("com.oracle.database.jdbc:ojdbc11:23.26.3.0.0")
+    implementation("com.oracle.database.jdbc:ojdbc11:23.26.4.0.0")
     implementation("org.yaml:snakeyaml:2.7")
     implementation("info.picocli:picocli:4.7.7")
     annotationProcessor("info.picocli:picocli-codegen:4.7.7")
